@@ -5,7 +5,7 @@ Static site for Amber Morris — Educator & Visual Artist. Built with
 
 ## Requirements
 
-- **Hugo Extended** `0.164.0` — a single binary. No npm, no `node_modules`,
+- **Hugo Extended** `0.172.4` — a single binary. No npm, no `node_modules`,
   nothing for Dependabot to scan. Styles are plain CSS, so there is no Sass
   toolchain to install. (The Extended build is used so Hugo's built-in image
   processing stays available for future use.)
